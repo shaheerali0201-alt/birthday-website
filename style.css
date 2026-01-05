@@ -1,0 +1,136 @@
+/* Basic Body + Background */
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom right, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+h2, h3 {
+  margin-bottom: 20px;
+}
+
+.para {
+  max-width: 600px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Animated Panda */
+.panda {
+  font-size: 80px;
+  position: relative;
+  animation: pandaSlide 2s ease-in-out infinite alternate;
+}
+
+@keyframes pandaSlide {
+  from { left: -50px; }
+  to { left: 50px; }
+}
+
+/* Button Styling */
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Animated button with hearts */
+.animated-btn {
+  background: white;
+  color: #ff4f81;
+  font-weight: 600;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.animated-btn:hover {
+  transform: scale(1.05);
+}
+
+.animated-btn::after {
+  content: " ❤️";
+  animation: heartBeat 1s infinite;
+  margin-left: 5px;
+}
+
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+}
+
+/* Flower/Firework Animations */
+.flower, .firework {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.flower {
+  top: -50px;
+  font-size: 24px;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); opacity:0; }
+}
+
+.firework {
+  bottom: 0;
+  font-size: 20px;
+  animation: explode 1.5s ease-out forwards;
+}
+
+@keyframes explode {
+  to { transform: translateY(-300px) scale(2); opacity:0; }
+}
+
+/* Memories Page */
+.memory-pic {
+  max-width: 80%;
+  border-radius: 15px;
+  margin: 20px auto;
+  display: block;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 1s ease;
+}
+
+.memory-pic.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  font-size: 14px;
+  opacity: 0.8;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Special Birthday Gift</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Page 0: Intro / Panda -->
+<div class="page active" id="page0">
+  <h1>Here is a special gift for you, my love of life</h1>
+  <h2>Meri Amna Batool ❤️</h2>
+  <div class="panda">🐼</div>
+  <button onclick="nextPage(1)">Open Your Gift</button>
+</div>
+
+<!-- Page 1: Happy Birthday My Love -->
+<div class="page" id="page1">
+  <h1>Happy Birthday My Love ❤️</h1>
+  <p class="para">You are the most beautiful part of my life, and today is all about you.</p>
+  <button class="animated-btn" onclick="nextPage(2)">Let's Celebrate 🎉</button>
+</div>
+
+<!-- Page 2: Are you excited? -->
+<div class="page" id="page2">
+  <h2>Are you excited? 😍</h2>
+  <button class="animated-btn" onclick="nextPage(3)">Yes ❤️</button>
+  <button class="animated-btn" onclick="nextPage(3)">Of course ❤️</button>
+</div>
+
+<!-- Page 3: Cake Page -->
+<div class="page" id="page3">
+  <h1>🎂 Cupcake Time!</h1>
+  <p>Light the candles and make a wish 🕯️</p>
+  <button class="animated-btn" onclick="nextPage(4)">Light Candles 🕯️</button>
+</div>
+
+<!-- Page 4: Heart Message -->
+<div class="page" id="page4">
+  <h1>Happy Birthday My Wife ❤️</h1>
+  <h3>11-02-2026</h3>
+  <h2>A Small Msg From My Heart 💌</h2>
+  <p class="para">
+    Loving you is the easiest and most beautiful thing I have ever done.
+  </p>
+  <button class="animated-btn" onclick="nextPage(5)">Our Memories 📸</button>
+</div>
+
+<!-- Page 5: Memories -->
+<div class="page" id="page5">
+  <h1>Our Memories 💞</h1>
+  <div id="memory-container"></div>
+  <button id="next-memory-btn" style="display:none;">OK ❤️</button>
+</div>
+
+<footer>
+  Forever yours (Shaheer &lt;3)
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
